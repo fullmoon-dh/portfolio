@@ -1,7 +1,7 @@
-# Du Hyeon Moon | Network Engineer · AX/DX · SRE
+# Du Hyeon Moon | Data Analytics · AX/DX
 
-> 수십만 대 규모 통신 인프라(OLT/ONU, MSPP/DWDM, 스위치)를 10년간 운용하며,
-> 반복 업무를 자동화 도구로 바꿔 전국 지역팀이 쓰게 만든 엔지니어입니다.
+> 통신 인프라를 10년간 다룬 현장 경험으로 지표를 설계하고,
+> 흩어진 데이터를 전국 운용팀이 매일 쓰는 도구로 만듭니다.
 
 ## 🔧 Case Studies
 
@@ -11,7 +11,7 @@
 | --- | --- | --- |
 | [장비 점검관리 사이트](case-studies/01-inspection-management2.md) | 운영이 종료된 외주 장비관리 시스템을 3개월 만에 사내 개발로 대체해, 전국 운용팀이 수만 식 장비를 한 시스템에서 관리하고 외주 운영비를 없앰 |  **Backend** Node.js 20 · Express 4 · express-session · bcryptjs<br>**DB** PostgreSQL (점검 이력 DB, `pg`) · 원천 DB 읽기 전용 조회<br>**Frontend** Vanilla JS 단일 페이지 · Bootstrap 5 · SVG 차트(직접 구현) · SheetJS(엑셀 내보내기)<br>**Infra** GitLab · 사내 PaaS(선언형 배포 설정) · Kubernetes · Secret Manager |
 | [선번장 통합 검색 · 웹 편집 시스템](case-studies/02-line-number-sheet.md) | 팀마다 양식이 다른 선번장 엑셀 파일 수십 개를 하나로 색인해서, 운용팀이 서비스관리번호·국소명만 입력하면 회선 위치를 바로 찾고 웹에서 원본 엑셀까지 고칠 수 있게 했다. | Python, Flask, PostgreSQL, openpyxl, gunicorn, Kubernetes(사내 PaaS) |
-| [HubFinder — Post 위치 · 관할지역 지도](case-studies/03-hubfinder.md) | 엑셀 파일 5종과 회선 DB에 흩어져 있던 전국 Post(현장 운용 거점)의 위치·관할 시군구·회선·장비·인원 정보를 지도 한 화면에 모았다. 운용팀은 이제 Post 하나의 규모와 순위를 클릭 한 번으로 확인한다. | **Backend** Node.js 20 · Express 4 · pg(PostgreSQL) · csv-parse · iconv-lite <br>**Frontend** 카카오맵 JavaScript SDK · wellknown(WKT 파싱) · Vanilla JS Data 카카오 로컬 API 지오코딩(Python, 사전 실행) <br>**Infra** GitLab · 사내 PaaS(선언형 배포 설정) · Kubernetes |
+| [HubFinder — Post 위치 · 관할지역 지도](case-studies/03-hubfinder.md) | 엑셀 파일 5종과 회선 DB에 흩어져 있던 전국 Post(현장 운용 거점)의 위치·관할 시군구·회선·장비·인원 정보를 지도 한 화면에 모았다. 운용팀은 이제 Post 하나의 규모와 순위를 클릭 한 번으로 확인한다. | **Backend** Node.js 20 · Express 4 · pg(PostgreSQL) · csv-parse · iconv-lite <br>**Frontend** 카카오맵 JavaScript SDK · wellknown(WKT 파싱) · Vanilla JS <br>**Data** 카카오 로컬 API 지오코딩(Python, 사전 실행) <br>**Infra** GitLab · 사내 PaaS(선언형 배포 설정) · Kubernetes |
 | [사내 빅데이터 분석 플랫폼 활용 교육](case-studies/04-data-platform-training.md) | 엑셀 수작업에 의존하던 팀별 운용 현황 · 실적 관리를 사내 빅데이터 분석 플랫폼으로 옮기도록, 팀장부터 전 구성원까지 기초부터 스크립트 활용까지 단계별 실습 교육을 설계 · 운영해 각 팀이 직접 데이터를 뽑아 업무에 바로 반영하게 만들었다. | 사내 빅데이터 분석 플랫폼(Elasticsearch 기반) · 피벗 / Join · GIS 시각화 · Painless 스크립트 |
 | [CI/CD 실습 교육 · 강의 자료 공유 보드](case-studies/05-CICD-practice-training.md) | 코드를 다뤄 본 적 없는 운용 구성원이 Git 커밋부터 사내 PaaS 자동 배포, DB 연동, AI 프롬프트로 웹앱 만들기까지 직접 해 보는 단계별 실습 교육을 설계 · 강의하고, 실습 코드를 나눠 주는 자료 보드를 서버 없이 GitHub Pages로 만들어 활용했다. | **교육 내용** Git · Jupyter Notebook · Python Flask · PostgreSQL · 사내 PaaS · Kubernetes<br>**자료 사이트** GitHub Pages · Vanilla JS · GitHub Contents API |
 
@@ -25,7 +25,7 @@
 
 ## 🛠 Skills
 
-`Python` `Elasticsearch` `PostgreSQL` `Kubernetes` `Streamlit` `BGP/MPLS` `MCP` `LangGraph`
+`Python` `SQL` `Elasticsearch` `PostgreSQL` `Node.js` `Flask` `Kubernetes` `BGP/MPLS`
 
 ## 🏆 Awards
 
@@ -47,5 +47,5 @@ AI·데이터 관련 사내 교육 이수 내역입니다.
 
 ## 📫 Contact
 
-- LinkedIn: [https://www.linkedin.com/in/du-hyeon-moon](Https://www.linkedin.com/in/du-hyeon-moon-638b6a40b?utm_source=share_via&utm_content=profile&utm_medium=member_ios)
+- LinkedIn: [https://www.linkedin.com/in/du-hyeon-moon-638b6a40b](https://www.linkedin.com/in/du-hyeon-moon-638b6a40b)
 - Email: enkie0116@gmail.com
